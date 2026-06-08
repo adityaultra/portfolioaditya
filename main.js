@@ -104,7 +104,7 @@ const images = [];
 const imageSeq = { frame: 0 };
 
 // Preload Images
-const currentFrame = index => `/assets/hero_seq_${index + 1}.png`;
+const currentFrame = index => `/assets/hero_image_${index + 1}.jpeg`;
 
 for (let i = 0; i < frameCount; i++) {
   const img = new Image();
