@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aditya Patel | Architecture & Design Portfolio</title>
+    <meta name="description" content="Portfolio of Aditya Patel, a passionate architecture student and graphic designer with experience in spatial design, 3D rendering, and visual branding." />
+    <meta name="keywords" content="Aditya Patel, Architect, Graphic Designer, Architecture Portfolio, B.Arch, MANIT Bhopal, SSA Architects, Toorynaad, NASA MSL" />
+    <meta name="author" content="Aditya Patel" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="site-nav">
+      <div class="nav-left">
+        <a href="#" class="logo">Aditya Patel.</a>
+      </div>
+      <div class="nav-center">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#process">Process</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <button class="menu-btn">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section (Scroll Driven Sequence) -->
+      <section id="hero" class="hero-section">
+        <div class="hero-canvas-container">
+          <canvas id="hero-canvas"></canvas>
+          <div class="hero-content">
+            <h1 class="hero-title fade-up">Aditya Patel</h1>
+            <div class="hero-subtitle fade-up" style="transition-delay: 0.1s;">
+              <p>Architecture Student & Graphic Designer</p>
+            </div>
+            <div class="hero-cta fade-up" style="transition-delay: 0.2s;">
+              <a href="#projects" class="btn-minimal">[ View Projects ]</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section section-padding">
+        <div class="container about-grid">
+          <div class="about-image reveal-image">
+            <div class="image-wrapper">
+              <img src="/assets/aditya_portrait.png" alt="Aditya Patel Portrait" />
+            </div>
+          </div>
+          <div class="about-content">
+            <h2 class="section-title fade-up">Aditya Patel</h2>
+            <div class="editorial-text fade-up">
+              <p>I am Aditya Patel, a confident and passionate architecture student and graphic designer with over two years of industry experience. I am deeply enthusiastic about exploring and learning the creative aspects of art and design.</p>
+              <p>For me, architecture is a multidisciplinary field that extends far beyond the classroom—it's a journey of practical learning, observation, and expression. I believe in understanding architecture through real-world experiences while continuously pushing the boundaries of my creativity.</p>
+            </div>
+            <div class="areas-of-interest fade-up">
+              <h3>Areas of Focus</h3>
+              <ul>
+                <li>Architecture & Spatial Design</li>
+                <li>Graphic & Brand Design</li>
+                <li>3D Visualization & Rendering</li>
+                <li>Landscape Architecture</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects Section -->
+      <section id="projects" class="projects-section section-padding">
+        <div class="container">
+          <div class="section-header fade-up">
+            <h2 class="section-title">Selected Works</h2>
+            <p class="section-subtitle">A curated collection of architectural narratives.</p>
+          </div>
+          
+          <div class="projects-grid">
+            <!-- Project 1: Arjun KV Residence -->
+            <article class="project-card fade-up" data-project="1" id="project-card-1"
+                     data-location="Kerala, India"
+                     data-context="Freelance"
+                     data-tools="3DS Max, Corona Renderer"
+                     data-desc="This residence can be aptly described as a 'House of Details.' It embodies tropical modernism through the thoughtful use of vernacular materials, including teak wood, terracotta jali, and rubble stone masonry. The roof features traditional Kerala clay tiles, adding to the home's unique blend of contemporary and regional design elements.">
+              <div class="project-image-wrapper">
+                <img src="/assets/hero_seq_1.png" alt="Arjun KV Residence" class="project-img" />
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="location">Kerala, India</span>
+                  <span class="context">Freelance</span>
+                </div>
+                <h3 class="project-name">Arjun KV Residence</h3>
+                <p class="project-type">3DS Max & Corona Renderer</p>
+              </div>
+            </article>
+
+            <!-- Project 2: Hofmeier Residence -->
+            <article class="project-card fade-up" data-project="2" id="project-card-2"
+                     data-location="Zurich, Switzerland"
+                     data-context="Freelance"
+                     data-tools="3DS Max, Corona Renderer"
+                     data-desc="This restoration project is quite intriguing. Romanesque architectural structure, Built in 1966 by architect Ar. Munchen, the house was later abandoned due to financial issues. The client discovered us online and reached out with a strong interest in collaborating on its renovation.">
+              <div class="project-image-wrapper">
+                <img src="/assets/hero_seq_3.png" alt="Hofmeier Residence" class="project-img" />
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="location">Zurich, Switzerland</span>
+                  <span class="context">Freelance</span>
+                </div>
+                <h3 class="project-name">Hofmeier Residence</h3>
+                <p class="project-type">3DS Max & Corona Renderer</p>
+              </div>
+            </article>
+
+            <!-- Project 3: Hotel Oplunt Oasis -->
+            <article class="project-card card-large fade-up" data-project="3" id="project-card-3"
+                     data-location="Bhopal, India"
+                     data-context="Academic"
+                     data-tools="Rhino 3D, Enscape"
+                     data-desc="After conducting an in-depth study of Bhopal's history, particularly its old architectural structures, we drew inspiration from various details and elements found in these historic buildings. We then designed a heritage hotel that fuses Arabic and Indian elements, resulting in a visually striking and uniquely captivating experience.">
+              <div class="project-image-wrapper">
+                <img src="/assets/hero_seq_4.png" alt="Hotel Oplunt Oasis" class="project-img" />
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="location">Bhopal, India</span>
+                  <span class="context">Academic</span>
+                </div>
+                <h3 class="project-name">Hotel Oplunt Oasis</h3>
+                <p class="project-type">Rhino 3D & Enscape Render</p>
+              </div>
+            </article>
+
+            <!-- Project 4: Texcio Gaming Office -->
+            <article class="project-card fade-up" data-project="4" id="project-card-4"
+                     data-location="Coimbatore, India"
+                     data-context="Interior Design"
+                     data-tools="3DS Max, Corona Renderer"
+                     data-desc="The Texcio gaming office features a design that emphasizes angled lines and a color scheme of orange, black, and white. The orange hue is created entirely through profile lights, co lights, and spot lighting. The interior incorporates concrete texture paint, wooden paneling, and furniture, adding to the overall aesthetic.">
+              <div class="project-image-wrapper">
+                <img src="/assets/hero_seq_5.png" alt="Texcio Gaming Office" class="project-img" />
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="location">Coimbatore, India</span>
+                  <span class="context">Interior Design</span>
+                </div>
+                <h3 class="project-name">Texcio Gaming Office</h3>
+                <p class="project-type">3DS Max & Corona Renderer</p>
+              </div>
+            </article>
+
+            <!-- Project 5: Sudhakar Fam House -->
+            <article class="project-card fade-up" data-project="5" id="project-card-5"
+                     data-location="Coimbatore, India"
+                     data-context="Internship"
+                     data-tools="3DS Max, Corona Renderer"
+                     data-desc="The property spans one acre of land, with 70 percent of the area dedicated to landscaping. Scope of work: Landscape design, Lighting drawing, working drawing, elevation detailing, 3d Visualization full project.">
+              <div class="project-image-wrapper">
+                <img src="/assets/hero_seq_2.png" alt="Sudhakar Fam House" class="project-img" />
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="location">Coimbatore, India</span>
+                  <span class="context">Internship</span>
+                </div>
+                <h3 class="project-name">Sudhakar Fam House</h3>
+                <p class="project-type">3DS Max & Corona Renderer</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Architectural Process -->
+      <section id="process" class="process-section section-padding">
+        <div class="container">
+          <h2 class="section-title text-center fade-up">The Methodology</h2>
+          <div class="process-timeline">
+            <div class="process-step fade-up">
+              <span class="step-num">01</span>
+              <h4>Research</h4>
+              <p>Site analysis, cultural context, and typological studies.</p>
+            </div>
+            <div class="process-step fade-up">
+              <span class="step-num">02</span>
+              <h4>Concept</h4>
+              <p>Spatial narratives, form finding, and programmatic strategy.</p>
+            </div>
+            <div class="process-step fade-up">
+              <span class="step-num">03</span>
+              <h4>Development</h4>
+              <p>Material exploration, structural integration, and detailing.</p>
+            </div>
+            <div class="process-step fade-up">
+              <span class="step-num">04</span>
+              <h4>Visualization</h4>
+              <p>Cinematic lighting studies, atmospheric rendering, and VR.</p>
+            </div>
+            <div class="process-step fade-up">
+              <span class="step-num">05</span>
+              <h4>Documentation</h4>
+              <p>Precise construction drawings and technical specifications.</p>
+            </div>
+            <div class="process-step fade-up">
+              <span class="step-num">06</span>
+              <h4>Execution</h4>
+              <p>Site supervision, craftsmanship alignment, and realization.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience & Skills -->
+      <section id="experience" class="experience-skills-section section-padding">
+        <div class="container dual-grid">
+          <!-- Experience -->
+          <div class="experience-column">
+            <h2 class="section-title fade-up">Chronicle</h2>
+            <div class="timeline-list">
+              <div class="timeline-item fade-up">
+                <span class="timeline-date">June 2024</span>
+                <h4 class="timeline-role">Intern Architect</h4>
+                <p class="timeline-org">SSA Architects</p>
+                <p class="timeline-desc" style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">Gained insights into architectural workflows, concept development, client interactions, and drafting with SketchUp, AutoCAD, and Enscape.</p>
+              </div>
+              <div class="timeline-item fade-up">
+                <span class="timeline-date">Sept 2023 — Present</span>
+                <h4 class="timeline-role">Design Head</h4>
+                <p class="timeline-org">Toorynaad | MANIT Society</p>
+                <p class="timeline-desc" style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">Led design initiatives and campaigns for Central India's largest Hindi cultural society, managing teams, visual consistency, and event materials.</p>
+              </div>
+              <div class="timeline-item fade-up">
+                <span class="timeline-date">2022 — 2027</span>
+                <h4 class="timeline-role">Bachelor of Architecture (B.Arch)</h4>
+                <p class="timeline-org">Maulana Azad National Institute of Technology (MANIT), Bhopal</p>
+              </div>
+              <div class="timeline-item fade-up">
+                <span class="timeline-date">Aug 2020 — Jan 2023</span>
+                <h4 class="timeline-role">Graphic Designer</h4>
+                <p class="timeline-org">Ultracreation IT Solutions</p>
+                <p class="timeline-desc" style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">Led multiple graphic and branding design projects, utilizing Photoshop, Illustrator, and CorelDRAW for client visual content.</p>
+              </div>
+              <div class="timeline-item fade-up">
+                <span class="timeline-date">2010 — 2021</span>
+                <h4 class="timeline-role">Schooling</h4>
+                <p class="timeline-org">Beersheba International School, Pipariya</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Skills & Awards -->
+          <div class="skills-column">
+            <h2 class="section-title fade-up">Toolkit</h2>
+            <div class="skills-grid fade-up">
+              <span class="skill-tag">Photoshop</span>
+              <span class="skill-tag">Illustrator</span>
+              <span class="skill-tag">Premiere Pro</span>
+              <span class="skill-tag">InDesign</span>
+              <span class="skill-tag">AutoCAD</span>
+              <span class="skill-tag">SketchUp</span>
+              <span class="skill-tag">Revit</span>
+              <span class="skill-tag">Enscape</span>
+              <span class="skill-tag">Lumion</span>
+              <span class="skill-tag">Blender</span>
+              <span class="skill-tag">GIS</span>
+            </div>
+
+            <div class="awards-section" style="margin-top: 5rem;">
+              <h2 class="section-title fade-up">Recognition</h2>
+              <div class="timeline-list">
+                <div class="timeline-item fade-up" style="border-bottom: none; padding-bottom: 0; margin-bottom: 2rem;">
+                  <span class="timeline-date">2025</span>
+                  <h4 class="timeline-role">Citation Award</h4>
+                  <p class="timeline-org">Mohammed Shaheer Landscape Trophy (MSL), NASA</p>
+                </div>
+                <div class="timeline-item fade-up" style="border-bottom: none; padding-bottom: 0; margin-bottom: 0;">
+                  <span class="timeline-date">2015</span>
+                  <h4 class="timeline-role">Silver Medal</h4>
+                  <p class="timeline-org">Taekwondo National Championship</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="contact-section section-padding">
+        <div class="container contact-grid">
+          <div class="contact-statement fade-up">
+            <h2>Let's Create Meaningful Spaces.</h2>
+            
+            <div class="contact-details-list" style="margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2.5rem;">
+              <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+                <span style="font-family: var(--font-body); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">Location</span>
+                <span style="font-size: 1.1rem; color: var(--text-primary);">MANIT, Bhopal, India</span>
+              </div>
+              
+              <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+                <span style="font-family: var(--font-body); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-secondary);">Direct Contact</span>
+                <span style="font-size: 1.1rem; color: var(--text-primary);"><a href="tel:+919685616010" style="text-decoration: underline;">+91 96856 16010</a></span>
+                <span style="font-size: 1.1rem; color: var(--text-primary);"><a href="mailto:architect.adityapatel@gmail.com" style="text-decoration: underline;">architect.adityapatel@gmail.com</a></span>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/aditya-patel-94ba6121a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://www.instagram.com/its_ar.aditya" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a href="https://www.youtube.com/@AARKO_PUNCH" target="_blank" rel="noopener noreferrer">YouTube</a>
+            </div>
+          </div>
+          <div class="contact-form-container fade-up">
+            <form class="minimal-form">
+              <div class="form-group">
+                <input type="text" id="name" placeholder="Name" required />
+                <label for="name">Name</label>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" placeholder="Email" required />
+                <label for="email">Email</label>
+              </div>
+              <div class="form-group">
+                <textarea id="message" placeholder="Message" rows="1" required></textarea>
+                <label for="message">Message</label>
+              </div>
+              <button type="submit" class="btn-minimal">Send Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="footer-left">
+          <h2>Aditya Patel.</h2>
+          <p class="philosophy">Architecture student & Graphic Designer.<br/>Designing beyond structures.</p>
+        </div>
+        <div class="footer-right">
+          <p>&copy; 2026 Aditya Patel. All rights reserved.</p>
+          <a href="#" class="back-to-top">Back to Top <i data-lucide="arrow-up"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Detail Modal Overlay -->
+    <div id="project-modal" class="project-modal">
+      <div class="modal-close">
+        <button id="close-modal"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-content-scroll">
+        <div class="modal-hero">
+          <img src="" id="modal-hero-img" alt="Project Hero" />
+          <div class="modal-hero-overlay"></div>
+          <h1 id="modal-title" class="modal-title">Project Title</h1>
+        </div>
+        <div class="modal-body container section-padding">
+          <div class="modal-meta-grid">
+            <div><strong>Location:</strong> <span id="modal-location"></span></div>
+            <div><strong>Context:</strong> <span id="modal-context"></span></div>
+            <div><strong>Toolkit:</strong> <span id="modal-tools"></span></div>
+          </div>
+          <div class="modal-editorial">
+            <h3>Design Narrative</h3>
+            <p id="modal-desc"></p>
+          </div>
+          <div class="modal-gallery">
+            <img src="/assets/hero_seq_4.png" alt="Interior View" class="gallery-img reveal-image" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
